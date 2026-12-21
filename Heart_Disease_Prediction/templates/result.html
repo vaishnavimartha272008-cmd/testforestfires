@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HeartCare | Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="/" class="brand">
+            <span class="brand-icon">♥</span>
+            HeartCare
+        </a>
+        <span>Prediction Result</span>
+    </nav>
+
+    <main class="result-container">
+
+        <section class="result-card">
+
+            <div class="result-icon">✓</div>
+
+            <span class="eyebrow">ANALYSIS COMPLETED</span>
+
+            <h1>Your Model Result</h1>
+
+            <div class="prediction-output">
+                {{ prediction }}
+            </div>
+
+            <p class="result-description">
+                Your input values were processed by the trained
+                Logistic Regression model.
+            </p>
+
+            <a href="/" class="back-btn">
+                ← Make Another Prediction
+            </a>
+
+            <p class="disclaimer">
+                This is an educational machine learning demonstration,
+                not a medical diagnosis.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <a href="/" class="brand footer-brand">♥ HeartCare</a>
+        <p>Built with Python, Flask and Machine Learning.</p>
+    </footer>
+
+</body>
+</html>
+
